@@ -1,3 +1,5 @@
+Welcome to HeavenMS wiki!
+
 ---------------------------
 DISCLAIMER:
 ---------------------------
