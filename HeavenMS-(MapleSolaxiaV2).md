@@ -11,7 +11,7 @@ normal WZs will load properly, there is no guarantee in-game bugs and issues
 may arise because of some incompatibilities with the clean files.
 
 ---------------------------
-Feature list (as of rev155):
+Feature list (as of rev156):
 ---------------------------
 
 PQs:
