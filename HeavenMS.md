@@ -38,12 +38,18 @@ PQs:
 * Mu Lung Dojo.
 * Capt. Latanica remade as an event (parties can now fight the boss).
 
+![](https://i.imgur.com/Wo3WWtK.png)
+![](https://i.imgur.com/qnchpGO.png)
+
 Skills:
 
 * Some skills behaving oddly have been patched, such as Steal, Venomous Star/Stab and Mystic Doors.
 * Maker skill features properly developed.
 * Server is using heuristics to calculate fee costs for the Maker (errors sums up to 8k mesos, reagent errors stacks up comformant with it's level).
 * New skill: Chair Mastery (max lv 1) - Players having this passive skill can gain a significant boost of HP/MP recovery when sitting on a field/map chair.
+
+![](https://i.imgur.com/FTuhRLg.png)
+![](https://i.imgur.com/LcDdiDq.png)
 
 Quests:
 
@@ -60,6 +66,9 @@ Quests:
 * Reviewed 4th job skill questlines as a whole.
 * Complete overhaul on the 3rd job quiz (explorers), with all 40-question pool now made available.
 
+![](https://i.imgur.com/uhL9gUT.png)
+![](https://i.imgur.com/b1NQt2C.png)
+
 Player Social Network:
 
 * Guild and Alliance system fully functional.
@@ -70,6 +79,10 @@ Player Social Network:
 * Item pickup cooldown on non-owned/non-partyowned items functional.
 * Further improved the server's ranking system, now displaying properly daily player ranking movement.
 * Automated support for Player NPCs and Hall of Fame.
+
+![](https://i.imgur.com/IoDuaYt.png)
+![](https://i.imgur.com/MZ1yIIc.png)
+![](https://i.imgur.com/86PrK34.png)
 
 Cash & Items:
 
@@ -87,6 +100,10 @@ Cash & Items:
 * Kite.
 * Cash Shop Surprise.
 * Maple Life.
+
+![](https://i.imgur.com/wWhBc2N.png)
+![](https://i.imgur.com/d3VRMRx.png)
+![](https://i.imgur.com/RFSTl5v.png)
 
 Monsters, Maps & Reactors:
 
@@ -109,6 +126,11 @@ Monsters, Maps & Reactors:
 * Updated many scripted portals not implementing SFX properly.
 * Updated Crimsonwood, World Tour, Nihal Desert and Neo City, enabling quest completion and game progression in these areas.
 * Giant Cake (anniversary-themed boss) drops Maple equipments, Maple scrolls, summoning bags and many more interesting items.
+
+![](https://i.imgur.com/199JH7n.png)
+![](https://i.imgur.com/yAvmU5K.png)
+![](https://i.imgur.com/yJJCwO6.png)
+![](https://i.imgur.com/1gvwV5Y.png)
 
 PQ potentials:
 
@@ -148,6 +170,11 @@ Server potentials:
 * Accounts can be created automatically when trying to login on an inexistent account -- credits to shavit.
 * Usage of Bcrypt (up-to-date) as the main password hashing algorithm, replacing old SHA's -- credits to shavit.
 
+![](https://i.imgur.com/YEr52gi.png)
+![](https://i.imgur.com/Ux1LpWA.png)
+![](https://i.imgur.com/bhQqyNA.png)
+![](https://i.imgur.com/tdcX5Ul.png)
+
 Admin/GM commands:
 
 * Server commands layered by GM levels.
@@ -186,6 +213,8 @@ Project:
 * Protected many flaws with login management system.
 * Heavily reviewed future task management inside the project. Way less trivial schedules are spawned now, relieving task overload on the TimerManager.
 * ThreadTracker: embedded auditing tool for run-time deadlock scanning throughout the server source (relies heavily on memory usage, designed only for debugging purposes).
+
+![](https://i.imgur.com/aG1UEaq.png)
 
 Exploits patched:
 
