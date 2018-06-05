@@ -28,7 +28,7 @@ may arise because of some incompatibilities with the clean files.
 Feature list (as of rev200):
 ---------------------------
 
-PQs:
+### PQs:
 
 * HPQ/KPQ/LPQ/LMPQ/OPQ/EllinPQ/PiratePQ/MagatiaPQ/HorntailPQ.
 * AmoriaPQ/TreasurePQ/ElnathPQ.
@@ -42,7 +42,7 @@ PQs:
 ![alt text](https://i.imgur.com/Wo3WWtK.png "CafePQ")
 ![alt text](https://i.imgur.com/qnchpGO.png "BossPQ")
 
-Skills:
+### Skills:
 
 * Some skills behaving oddly have been patched, such as Steal, Venomous Star/Stab and Mystic Doors.
 * Maker skill features properly developed.
@@ -52,7 +52,7 @@ Skills:
 ![alt text](https://i.imgur.com/FTuhRLg.png "Chair Mastery")
 ![alt text](https://i.imgur.com/LcDdiDq.png "Maker")
 
-Quests:
+### Quests:
 
 * Doll house quest functional.
 * Quests can now reward properly items when matching a reward item with the player's job.
@@ -70,7 +70,7 @@ Quests:
 ![alt text](https://i.imgur.com/uhL9gUT.png "3rd Job Quiz")
 ![alt text](https://i.imgur.com/b1NQt2C.png "Quest Meso Requirement")
 
-Player Social Network:
+### Player Social Network:
 
 * Guild and Alliance system fully functional.
 * Implemented Marriage system from the ground-up (excluding character packet encoding parts that were already present, proper credits given throughout the source files).
@@ -85,7 +85,7 @@ Player Social Network:
 ![alt text](https://i.imgur.com/MZ1yIIc.png "Engagement")
 ![alt text](https://i.imgur.com/86PrK34.png "Marriage")
 
-Cash & Items:
+### Cash & Items:
 
 * EXP/DROP/Cosmetic Coupons.
 * EXP/DROP coupons now appears as a buff effect when on active time.
@@ -106,7 +106,7 @@ Cash & Items:
 ![alt text](https://i.imgur.com/d3VRMRx.png "Owl of Minerva")
 ![alt text](https://i.imgur.com/RFSTl5v.png "Rate Coupons")
 
-Monsters, Maps & Reactors:
+### Monsters, Maps & Reactors:
 
 * Every monsterbook card is now droppable by overworld mobs.
 * Added meso drop data for basically every missing overworld mob.
@@ -133,21 +133,21 @@ Monsters, Maps & Reactors:
 ![alt text](https://i.imgur.com/yJJCwO6.png "Updated monsterbook data")
 ![alt text](https://i.imgur.com/1gvwV5Y.png "Neo City")
 
-PQ potentials:
+### PQ potentials:
 
 * Lobby system - Multiple PQ instances on same channel.
 * Expedition system - Multiples parties can attempt on a same instance (lobbies and expeds are mutually-exclusive).
 * Guild queue system - Guilds can register themselves on a queue for the GPQ.
 * EIM Pool system - After the first instance setup, next event instances are loaded beforehand and set on a pooling queue, optimizing future loadouts.
 
-Player potentials:
+### Player potentials:
 
 * Adventurer Mount quests functional.
 * All Equipment levels up.
 * Player level rates.
 * Gain fame by quests.
 
-Server potentials:
+### Server potentials:
 
 * Multi-worlds.
 * Inventory auto-gather and auto-sorting feature.
@@ -176,13 +176,13 @@ Server potentials:
 ![alt text](https://i.imgur.com/bhQqyNA.png "Guild Queue")
 ![alt text](https://i.imgur.com/tdcX5Ul.png "Inventory autogather/sorter")
 
-Admin/GM commands:
+### Admin/GM commands:
 
 * Server commands layered by GM levels.
 * Spawn Zakum/Horntail/Pinkbean.
 * New commands.
 
-External tools:
+### External tools:
 
 * MapleArrowFetcher - Updates min/max quantity dropped on all arrows drop data, calculations based on mob level and whether it's a boss or not.
 * MapleBossHpBarFetcher - Searches the quest WZ files and reports in all relevant data regarding mobs that has a boss HP bar whilst not having a proper "boss" label.
@@ -202,7 +202,7 @@ External tools:
 * MapleSkillMakerFetcher - Updates the DB Maker-related tables with the current info present on the WZs.
 * MapleSkillMakerReagentIndexer - Generates a new maker table describing all stat-improvements from the Maker reagents (those empowering crystals and jewels).
 
-Project:
+### Project:
 
 * Organized project code.
 * Highly updated drop data.
@@ -217,14 +217,14 @@ Project:
 
 ![alt text](https://i.imgur.com/aG1UEaq.png "Environment-change objects")
 
-Exploits patched:
+### Exploits patched:
 
 * Player being given free access to any character of any account once they have authenticated their account on login phase.
 * Player being given permission to delete any character of any account once they have authenticated their account on login phase.
 * Player being able to start/complete any quest freely.
 * Several assynchronous-oriented explots patched, highlights on those involving Fredrick & Duey.
 
-Localhost:
+### Localhost:
 
 * Removed the 'n' problem within NPC dialog.
 * Removed caps for MATK, WDEF, MDEF, ACC and AVOID.
@@ -236,7 +236,7 @@ Localhost:
 * Removed the AP assign block for novices.
 * Removed a block that would show up when trying to apply an attack gem on equipments that aren't weapons.
 
-Custom NPCs:
+### Custom NPCs:
 
 * Agent E: Accessory crafter.
 * Donation Box: Instant-sell NPC.
