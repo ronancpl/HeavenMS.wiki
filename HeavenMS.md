@@ -25,7 +25,7 @@ may arise because of some incompatibilities with the clean files.
 * HeavenMS staff has __no current intention__ to publicly open a server with this source, if that ever comes to happen this note will be lifted.
 
 ---------------------------
-Feature list (as of rev200):
+Feature list (as of rev203):
 ---------------------------
 
 ### PQs:
