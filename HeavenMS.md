@@ -30,7 +30,8 @@ Feature list (as of rev200):
 
 PQs:
 
-* HPQ/KPQ/LPQ/LMPQ/OPQ/EllinPQ/PiratePQ/MagatiaPQ/HorntailPQ/AmoriaPQ/TreasurePQ/ElnathPQ.
+* HPQ/KPQ/LPQ/LMPQ/OPQ/EllinPQ/PiratePQ/MagatiaPQ/HorntailPQ.
+* AmoriaPQ/TreasurePQ/ElnathPQ.
 * CWKPQ as Expedition-based event.
 * Expeditions: Scarga/Horntail/Showa/Balrog/Zakum/Pinkbean.
 * GuildPQ + Guild queue with multi-lobby systems available.
@@ -38,8 +39,8 @@ PQs:
 * Mu Lung Dojo.
 * Capt. Latanica remade as an event (parties can now fight the boss).
 
-![](https://i.imgur.com/Wo3WWtK.png)
-![](https://i.imgur.com/qnchpGO.png)
+![alt text](https://i.imgur.com/Wo3WWtK.png "CafePQ")
+![alt text](https://i.imgur.com/qnchpGO.png "BossPQ")
 
 Skills:
 
@@ -48,8 +49,8 @@ Skills:
 * Server is using heuristics to calculate fee costs for the Maker (errors sums up to 8k mesos, reagent errors stacks up comformant with it's level).
 * New skill: Chair Mastery (max lv 1) - Players having this passive skill can gain a significant boost of HP/MP recovery when sitting on a field/map chair.
 
-![](https://i.imgur.com/FTuhRLg.png)
-![](https://i.imgur.com/LcDdiDq.png)
+![alt text](https://i.imgur.com/FTuhRLg.png "Chair Mastery")
+![alt text](https://i.imgur.com/LcDdiDq.png "Maker")
 
 Quests:
 
@@ -66,8 +67,8 @@ Quests:
 * Reviewed 4th job skill questlines as a whole.
 * Complete overhaul on the 3rd job quiz (explorers), with all 40-question pool now made available.
 
-![](https://i.imgur.com/uhL9gUT.png)
-![](https://i.imgur.com/b1NQt2C.png)
+![alt text](https://i.imgur.com/uhL9gUT.png "3rd Job Quiz")
+![alt text](https://i.imgur.com/b1NQt2C.png "Quest Meso Requirement")
 
 Player Social Network:
 
@@ -80,9 +81,9 @@ Player Social Network:
 * Further improved the server's ranking system, now displaying properly daily player ranking movement.
 * Automated support for Player NPCs and Hall of Fame.
 
-![](https://i.imgur.com/IoDuaYt.png)
-![](https://i.imgur.com/MZ1yIIc.png)
-![](https://i.imgur.com/86PrK34.png)
+![alt text](https://i.imgur.com/IoDuaYt.png "Hall of Fame")
+![alt text](https://i.imgur.com/MZ1yIIc.png "Engagement")
+![alt text](https://i.imgur.com/86PrK34.png "Marriage")
 
 Cash & Items:
 
@@ -101,9 +102,9 @@ Cash & Items:
 * Cash Shop Surprise.
 * Maple Life.
 
-![](https://i.imgur.com/wWhBc2N.png)
-![](https://i.imgur.com/d3VRMRx.png)
-![](https://i.imgur.com/RFSTl5v.png)
+![alt text](https://i.imgur.com/wWhBc2N.png "Kite")
+![alt text](https://i.imgur.com/d3VRMRx.png "Owl of Minerva")
+![alt text](https://i.imgur.com/RFSTl5v.png "Rate Coupons")
 
 Monsters, Maps & Reactors:
 
@@ -127,10 +128,10 @@ Monsters, Maps & Reactors:
 * Updated Crimsonwood, World Tour, Nihal Desert and Neo City, enabling quest completion and game progression in these areas.
 * Giant Cake (anniversary-themed boss) drops Maple equipments, Maple scrolls, summoning bags and many more interesting items.
 
-![](https://i.imgur.com/199JH7n.png)
-![](https://i.imgur.com/yAvmU5K.png)
-![](https://i.imgur.com/yJJCwO6.png)
-![](https://i.imgur.com/1gvwV5Y.png)
+![alt text](https://i.imgur.com/199JH7n.png "Crog Boat")
+![alt text](https://i.imgur.com/yAvmU5K.png "Map bounds")
+![alt text](https://i.imgur.com/yJJCwO6.png "Updated monsterbook data")
+![alt text](https://i.imgur.com/1gvwV5Y.png "Neo City")
 
 PQ potentials:
 
@@ -170,10 +171,10 @@ Server potentials:
 * Accounts can be created automatically when trying to login on an inexistent account -- credits to shavit.
 * Usage of Bcrypt (up-to-date) as the main password hashing algorithm, replacing old SHA's -- credits to shavit.
 
-![](https://i.imgur.com/YEr52gi.png)
-![](https://i.imgur.com/Ux1LpWA.png)
-![](https://i.imgur.com/bhQqyNA.png)
-![](https://i.imgur.com/tdcX5Ul.png)
+![alt text](https://i.imgur.com/YEr52gi.png "Enhanced Buff system")
+![alt text](https://i.imgur.com/Ux1LpWA.png "Equipment levelup")
+![alt text](https://i.imgur.com/bhQqyNA.png "Guild Queue")
+![alt text](https://i.imgur.com/tdcX5Ul.png "Inventory autogather/sorter")
 
 Admin/GM commands:
 
@@ -214,7 +215,7 @@ Project:
 * Heavily reviewed future task management inside the project. Way less trivial schedules are spawned now, relieving task overload on the TimerManager.
 * ThreadTracker: embedded auditing tool for run-time deadlock scanning throughout the server source (relies heavily on memory usage, designed only for debugging purposes).
 
-![](https://i.imgur.com/aG1UEaq.png)
+![alt text](https://i.imgur.com/aG1UEaq.png "Environment-change objects")
 
 Exploits patched:
 
