@@ -24,6 +24,8 @@ may arise because of some incompatibilities with the clean files.
 
 * HeavenMS staff has __no current intention__ to publicly open a server with this source, if that ever comes to happen this note will be lifted.
 
+* This server source is __NOT intended to be stable__ as is. Proper deadlock review and other maintenance checks are needed in order to make it stable for production use.
+
 ---------------------------
 Feature list (as of rev203):
 ---------------------------
