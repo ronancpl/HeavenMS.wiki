@@ -9,3 +9,11 @@ Through transcribing records over a myriad of charts, the elaborated study case 
 The study is available on [https://heavenms-survey.home.blog/2019/12/24/project-visualizations/](https://heavenms-survey.home.blog/2019/12/24/project-visualizations/).
 
 Hope you have a nice time while reading!
+
+------------------------------------
+
+<details>
+  <summary>About the visualizing tool</summary>
+  <br>
+  The tool used for the generation of the charts is made open-source and can be found at <a href="https://github.com/ronancpl/HeavenMS-AuthorTracker">https://github.com/ronancpl/HeavenMS-AuthorTracker</a>.
+</details>
